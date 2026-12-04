@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-03T12:20:58Z",
+  "generated": "2026-12-04T13:35:37Z",
   "image": "memcached",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.6.45",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:19:05Z",
+      "generated": "2026-12-04T13:33:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -334,9 +334,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.6.45",
+      "app_version": "1.6.45_1",
       "arch": "aarch64",
-      "generated": "2026-12-03T12:19:09Z",
+      "generated": "2026-12-04T13:33:40Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -590,7 +590,7 @@
               "BSD4CLAUSE"
             ],
             "name": "cyrus-sasl",
-            "version": "2.1.28_6"
+            "version": "2.1.28_7"
           },
           {
             "licenses": [
@@ -611,14 +611,14 @@
               "BSD3CLAUSE"
             ],
             "name": "libevent",
-            "version": "2.1.13"
+            "version": "2.1.13_1"
           },
           {
             "licenses": [
               "BSD3CLAUSE"
             ],
             "name": "memcached",
-            "version": "1.6.45"
+            "version": "1.6.45_1"
           },
           {
             "licenses": [
@@ -632,7 +632,7 @@
               "BSD2CLAUSE"
             ],
             "name": "pkg",
-            "version": "2.9.3"
+            "version": "2.9.4"
           },
           {
             "licenses": [
