@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T09:54:32Z",
+  "generated": "2026-12-11T00:05:28Z",
   "image": "memcached",
   "tags": {
     "pkg-amd64": {
@@ -334,9 +334,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.6.45_1",
+      "app_version": "1.6.46",
       "arch": "amd64",
-      "generated": "2026-12-01T09:14:23Z",
+      "generated": "2026-12-11T00:04:55Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -401,7 +401,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-kerberos-lib",
-            "version": "15.1"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -520,7 +520,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-runtime",
-            "version": "15.1p7"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -541,7 +541,7 @@
               "BSD2CLAUSE"
             ],
             "name": "FreeBSD-utilities",
-            "version": "15.1p4"
+            "version": "15.1p8"
           },
           {
             "licenses": [
@@ -604,7 +604,7 @@
               "MIT"
             ],
             "name": "jq",
-            "version": "1.8.2"
+            "version": "1.8.2_1"
           },
           {
             "licenses": [
@@ -615,17 +615,17 @@
           },
           {
             "licenses": [
-              "BSD3CLAUSE"
+              "BSD-3-Clause"
             ],
             "name": "memcached",
-            "version": "1.6.45_1"
+            "version": "1.6.46"
           },
           {
             "licenses": [
               "BSD2CLAUSE"
             ],
             "name": "oniguruma",
-            "version": "6.9.10"
+            "version": "6.9.10_1"
           },
           {
             "licenses": [
