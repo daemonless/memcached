@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-17T12:56:42Z",
+  "generated": "2026-12-17T23:43:25Z",
   "image": "memcached",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.6.45_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:54:41Z",
+      "generated": "2026-12-17T23:41:32Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -252,7 +252,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -336,7 +336,7 @@
     "pkg-latest-aarch64": {
       "app_version": "1.6.45_1",
       "arch": "aarch64",
-      "generated": "2026-12-17T12:54:46Z",
+      "generated": "2026-12-17T23:41:36Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
