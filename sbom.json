@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T11:26:10Z",
+  "generated": "2026-12-17T22:57:25Z",
   "image": "memcached",
   "tags": {
     "pkg-amd64": {
@@ -334,9 +334,9 @@
       }
     },
     "pkg-latest-amd64": {
-      "app_version": "1.6.46",
+      "app_version": "1.6.47",
       "arch": "amd64",
-      "generated": "2026-12-11T00:04:55Z",
+      "generated": "2026-12-17T22:56:57Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -583,7 +583,7 @@
               "MPL20"
             ],
             "name": "ca_root_nss",
-            "version": "3.134"
+            "version": "3.135"
           },
           {
             "licenses": [
@@ -618,7 +618,7 @@
               "BSD-3-Clause"
             ],
             "name": "memcached",
-            "version": "1.6.46"
+            "version": "1.6.47"
           },
           {
             "licenses": [
