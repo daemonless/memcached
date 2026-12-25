@@ -1,11 +1,11 @@
 {
-  "generated": "2026-12-19T11:13:45Z",
+  "generated": "2026-12-25T11:26:25Z",
   "image": "memcached",
   "tags": {
     "pkg-aarch64": {
       "app_version": "1.6.45_1",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:12:00Z",
+      "generated": "2026-12-25T11:24:38Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -334,9 +334,9 @@
       }
     },
     "pkg-latest-aarch64": {
-      "app_version": "1.6.46",
+      "app_version": "1.6.47",
       "arch": "aarch64",
-      "generated": "2026-12-19T11:12:05Z",
+      "generated": "2026-12-25T11:24:43Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
@@ -618,7 +618,7 @@
               "BSD-3-Clause"
             ],
             "name": "memcached",
-            "version": "1.6.46"
+            "version": "1.6.47"
           },
           {
             "licenses": [
